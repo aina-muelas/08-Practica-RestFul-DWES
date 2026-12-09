@@ -176,5 +176,6 @@ class NotesController
 // redirect the user
         header('location: /notes');
         die();
+        
     }
 }
